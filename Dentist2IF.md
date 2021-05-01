@@ -5,17 +5,25 @@ This repository contains tools to help analyze immunofluorescence data from larg
 Table of contents
 =================
 * [Dentist2IF](#Dentist2IF)
-* [Dependencies](#dependencies)
 * [Expected input](#expected-input)
 * [Quick start](#quick-start)
-* [Stitching](#stitching)
-* [D2ThresholdGUI](#d2ThresholdGUI)
+* [D2IFGUI](#d2IFGUI)
   * [Main axes](#main-axes)
   * [Thumbnail axes](#thumbnail-axes)
-  * [Threshold axes](#threshold-axes)
   * [Adding and deleting masks and nuclei](#Adding-and-deleting-masks-and-nuclei)
-* [Importing CellPose nuclei masks](#importing-cellpose-nuclei-masks)
+* [Cellpose](#cellpose)
 * [Troubleshooting](#troubleshooting)
 
-Dependencies
-=============
+Expected input
+==============
+Dentist2IF expects images from a **tiled rectangular scan** in a **single z-plane**. Future updates may enable averaging or max-merge over multiple z-planes. For now, if your scan contains multiple z-planes, only the first z-plane will be read into the GUI.
+
+Your scan may contain one or more fluorescence channels in the set: ['DAPI', 'YFP', 'GFP', 'CY3', 'A594', 'CY5', 'A647' '700' or 'CY7']. If you'd like to process other fluorescence channels, you may need to modify the map in +d2utils/readND2Channels.m. 
+
+If you'd like to quantify nuclear fluorescence or use nuclei to identify cells, Dentist2IF can use DAPI images to auto-segment nuclei.
+
+Quick start
+============
+
+D2IFGUI
+==============
