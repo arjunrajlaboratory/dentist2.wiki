@@ -35,8 +35,14 @@ Quick start
 ============
 Please see the Dentist2 [homepage](https://github.com/arjunrajlaboratory/dentist2/) for instructions on how to stitch a tiled scan. If your data is tiled, please use the stitchingGUI before launching the D2IFGUI. 
 
-If you would like to use Cellpose to segment nuclei or cells, please see instructions [below](#cellpose)
+If you would like to use Cellpose to segment nuclei or cells, please see instructions [below](#cellpose).
 
 **Annotated screenshot of IF GUI**
 
 ![IFGUI](https://github.com/arjunrajlaboratory/dentist2/blob/master/diagrams/D2IFGUI.png)
+
+Cellpose
+========
+
+Troubleshooting
+===============
