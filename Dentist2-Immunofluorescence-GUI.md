@@ -6,6 +6,7 @@ Table of contents
 =================
 * [Dentist2IF](#Dentist2IF)
 * [Dependencies](#dependencies)
+* [Constraints](#constraints)
 * [Expected input](#expected-input)
 * [Quick start](#quick-start)
 * [D2IFGUI](#d2IFGUI)
@@ -17,7 +18,10 @@ Table of contents
 
 Dependencies
 ============
-Please see the Dentist2 homepage for information on software dependencies. 
+Please see the Dentist2 [homepage](https://github.com/arjunrajlaboratory/dentist2/) for information on software dependencies. 
+
+Constraints
+===========
 
 Expected input
 ==============
@@ -29,6 +33,7 @@ If you'd like to quantify nuclear fluorescence or use nuclei to identify cells, 
 
 Quick start
 ============
+Please see the Dentist2 [homepage](https://github.com/arjunrajlaboratory/dentist2/) for instructions on how to stitch a tiled scan. If your data is tiled, please use the stitchingGUI before launching the D2IFGUI. 
 
 
 
