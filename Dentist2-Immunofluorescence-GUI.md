@@ -10,9 +10,9 @@ Table of contents
 * [Expected input](#expected-input)
 * [Quick start](#quick-start)
 * [D2IFGUI](#d2IFGUI)
-  * [Main axes](#main-axes)
-  * [Thumbnail axes](#thumbnail-axes)
-  * [Adding and deleting masks and nuclei](#Adding-and-deleting-masks-and-nuclei)
+  * [Adding and deleting nuclei](#Adding-and-deleting-nuclei)
+  * [Masking cells](#masking-cells)
+  * [Masking the image](#masking-the-image)
 * [Cellpose](#cellpose)
 * [Troubleshooting](#troubleshooting)
 
@@ -55,6 +55,14 @@ As described [below](#d2IFGUI), use the threshold GUI to adjust the spot intensi
 
 D2IFGUI
 =======
+Adding and deleting nuclei
+--------------------------
+
+Masking cells
+-------------
+
+Masking the image
+-----------------
 
 Cellpose
 ========
