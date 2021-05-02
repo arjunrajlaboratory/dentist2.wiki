@@ -1,1 +1,1 @@
-Welcome to the Dentist2 wiki. For a guide on how to analyze RNA FISH data, please see the Dentist2 Github homepage. For all other guides, including instruction for running the Dentist2 immunofluorescence GUI, please select the appropriate page on the right.  
+Welcome to the Dentist2 wiki. For a guide on how to analyze RNA FISH data, please see the Dentist2 Github [homepage](https://github.com/arjunrajlaboratory/dentist2). For all other guides, including instruction for running the Dentist2 immunofluorescence GUI, please select the appropriate page on the right.  
