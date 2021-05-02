@@ -5,6 +5,7 @@ This repository contains tools to help analyze immunofluorescence data from larg
 Table of contents
 =================
 * [Dentist2IF](#Dentist2IF)
+* [Dependencies](#dependencies)
 * [Expected input](#expected-input)
 * [Quick start](#quick-start)
 * [D2IFGUI](#d2IFGUI)
@@ -13,6 +14,10 @@ Table of contents
   * [Adding and deleting masks and nuclei](#Adding-and-deleting-masks-and-nuclei)
 * [Cellpose](#cellpose)
 * [Troubleshooting](#troubleshooting)
+
+Dependencies
+============
+Please see the Dentist2 homepage for information on software dependencies. 
 
 Expected input
 ==============
@@ -25,5 +30,8 @@ If you'd like to quantify nuclear fluorescence or use nuclei to identify cells, 
 Quick start
 ============
 
-D2IFGUI
-==============
+
+
+**Annotated screenshot of IF GUI**
+
+![IFGUI](https://github.com/arjunrajlaboratory/dentist2/blob/master/diagrams/D2IFGUI.png)
