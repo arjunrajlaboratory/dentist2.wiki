@@ -38,7 +38,7 @@ Please see the Dentist2 [homepage](https://github.com/arjunrajlaboratory/dentist
 
 If you would like to use Cellpose to segment nuclei or cells, please see instructions [below](#cellpose).
 
-Next, launch the thresholding GUI by typing the following:
+To launch the IF GUI, type the following into your MATLAB console:
 ```matlab
 >>h = d2IF.launchD2IFGUI();
 ```
@@ -48,7 +48,7 @@ or if you're loading a pre-stitched scan:
 ```
 When first launching the IF GUI, it may take several minutes for the software to stitch the scan, segment nuclei and cells, and quantify fluorescence. The processed data are automatically saved to your working directory and can be loaded more quickly if you need to close MATLAB and restart the GUI. In addition, if the GUI handle (h) is still in your workspace, you can relaunch the GUI by typing `>>h.relaunchGUI;` without having to reload the data.
 
-As described [below](#d2IFGUI), use the threshold GUI to adjust the spot intensity threshold and mask, add, or delete erroneous spots and cells. When you are finished, you can export the data into a summarized table of spots per cell ('spotsSummary.csv') by clicking on the export button. When you close the GUI window, data for all spot calls, nuclei and masks will be saved to 'spots.csv', 'nuclei.csv' and 'masks.csv', respectively. 
+As described in more detail [below](#d2IFGUI), use the IF GUI to segment boundaries of nuclei and cells and mask regions of your scan. When you are finished, you can save the cell and mask coordinates to "\*\*\*boundairesIF.csv" and export the IF quantification to "IFquantTable.csv" by clicking on the save/export button. These tables will also be saved automatically when you close the GUI window.
 
 **Annotated screenshot of IF GUI**
 
