@@ -48,7 +48,7 @@ or if you're loading a pre-stitched scan:
 ```
 When first launching the IF GUI, it may take several minutes for the software to stitch the scan, segment nuclei and cells, and quantify fluorescence. The processed data are automatically saved to your working directory and can be loaded more quickly if you need to close MATLAB and restart the GUI. In addition, if the GUI handle (h) is still in your workspace, you can relaunch the GUI by typing `>>h.relaunchGUI;` without having to reload the data.
 
-As described in more detail [below](#d2IFGUI), use the IF GUI to segment boundaries of nuclei and cells and mask regions of your scan. When you are finished, you can save the cell and mask coordinates to "\*\*\*boundairesIF.csv" and export the IF quantification to "IFquantTable.csv" by clicking on the save/export button. These tables will also be saved automatically when you close the GUI window.
+As described in more detail [below](#d2IFGUI), use the IF GUI to segment boundaries of nuclei and cells and mask regions of your scan. When you are finished, you can save the nucleus, cell and mask coordinates to "\*\*\*boundairesIF.csv" and export the IF quantification to "IFquantTable.csv" by clicking on the save/export button. These tables will also be saved automatically when you close the GUI window.
 
 **Annotated screenshot of IF GUI**
 
