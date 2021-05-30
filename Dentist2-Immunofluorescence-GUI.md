@@ -70,3 +70,11 @@ Cellpose
 
 Troubleshooting
 ===============
+* Problem: The cytoplasmic donut is too large. 
+  * Possible Reason: By default, D2IF sets the cytoplasm radius at 20 pixels from the edge of the nucleus mask. 
+  * Possible Solution: You can adjust the cytoplasm radius using the method changeCytoRadius in the d2IFController. For example, by typing `h.IFController.changeCytoRadius(5);` into your MATLAB console, you can set the cytoplasm radius to 5 pixels.
+
+* Problem: My scan was acquired at 20X magnification and Dentist2 is doing a terrible job at masking nuclei. 
+  * Possible Reason: D2IF effectively uses 3 parameters to mask nuclei: 1. the minimum nucleus area in pixels, 2. the sensitivity parameter for ![MATLAB's adaptive thresholding function] (https://www.mathworks.com/help/images/ref/adaptthresh.html) and 3. the radius of the strel disk used for smoothing the edges of nuclei. The default values for these parameters were selected based on scans acquired at 60X magnification. 
+  * Possible Solution: You can adjust the minimum nucleus area, the adaptthresh sensitivity parameter, and the strel radius parameter using the adjustNucleiParameters method in the d2IFController. For example, by typing `h.d2IFController.adjustNucleiParameters(200, 'sensitivity', 0.2, 'strelRad', 5);` into your MATLAB console, you can set the minimum nucleus area to 200 pixels, the adaptthresh sensitivity to 0.2 and these strel disk radius to 5 (these values worked OK for 20X images of Calu-3 cells). Note that the DAPI signal intensity and contrast also affect nucleus masking but currently, Dentist2 does not include methods for adjusting these features. 
+  * Possible Solution 2: I've found that ![Cellpose](https://github.com/MouseLand/cellpose) does a much better job at masking nuclei in lower mag images (e.g. 20X) than the adaptive thresholding algorithm uses in Dentist2. You can find detailed instructions for running Cellpose ![here](https://cellpose.readthedocs.io/en/latest/) and a tutorial based on my own experience in the [Cellpose](#cellpose) section above. 
